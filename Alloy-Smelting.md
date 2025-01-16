@@ -2,7 +2,7 @@ In this mod, a new block entity **(Alloy Smelter)** and recipe type **(Alloy Sme
 
 ## Alloy Smelter
 Alloy Smelter is a block entity that combine 2 different ingot into a new ingot.
-Alloy Smelter is a block that require energy to run. Fuel can be inputted to **Alloy Smelter** to generate energy or conencting a cable/generator from other mod.
+Alloy Smelter is a block that require energy to work. Fuel can be inputted to **Alloy Smelter** to generate energy or conencting a cable/generator from other mod.
 
 ### Recipe (Crafting Table)
 **X: Furnace**
