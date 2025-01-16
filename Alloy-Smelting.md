@@ -1,4 +1,3 @@
-# Alloy Smelting
 In this mod, a new block entity **(Alloy Smelter)** and recipe type **(Alloy Smelting)** is added.
 
 ## Alloy Smelter
