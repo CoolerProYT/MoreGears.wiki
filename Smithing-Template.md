@@ -6,7 +6,7 @@ There are 2 way to craft this template.
 ### Recipe from Netherite Upgrade Smithing Template
 **X: Netehrite Ingot**
 
-**s: Netherite Upgrade Smithing Template**
+**S: Netherite Upgrade Smithing Template**
 
 **N: Titanium Ingot**
 
@@ -18,7 +18,7 @@ There are 2 way to craft this template.
 ### Recipe from Titanium Upgrade Smithing Template
 **X: Netherite Ingot**
 
-**s: Titanium Upgrade Smithing Template**
+**S: Titanium Upgrade Smithing Template**
 
 **N: Blackstone**
 
@@ -34,7 +34,7 @@ There are 2 way to craft this template.
 ### Recipe from Titanium Upgrade Smithing Template
 **X: Titanium Ingot**
 
-**s: Titanium Upgrade Smithing Template**
+**S: Titanium Upgrade Smithing Template**
 
 **N: Enderite Ingot**
 
@@ -46,7 +46,7 @@ There are 2 way to craft this template.
 ### Recipe from Enderite Upgrade Smithing Template
 **X: Titanium Ingot**
 
-**s: Enderite Upgrade Smithing Template**
+**S: Enderite Upgrade Smithing Template**
 
 **N: End Stone**
 
