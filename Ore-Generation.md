@@ -11,6 +11,8 @@ Ruby ore will be generated between y=-64 and y=64
 ### Titanium Ore
 Titanium ore will be generated between y=-64 and y=25
 
+**Tips:** Titanium Ore can survive TNT explosion
+
 ## End
 ### Enderite Ore
 Enderite ore will be generated between y=-64 and y=128
